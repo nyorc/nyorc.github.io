@@ -1,6 +1,6 @@
 baseurl: https://nyorc.github.io/
 title: "Nyo Study Notes"
-languageCode: zh-tw
+locale: zh-tw
 theme: "PaperMod"
 pagination:
   pagerSize: 20
