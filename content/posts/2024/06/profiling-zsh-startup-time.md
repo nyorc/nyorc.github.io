@@ -2,7 +2,6 @@
 title: "剖析 zsh 啟動時間"
 date: 2024-06-10T09:12:14+08:00
 tags: [terminal, zsh, profiling]
-draft: true
 ---
 在上一篇文章([用 zsh-bench 來測試 zsh 啟動速度](/posts/2024/06/test-the-zsh-startup-speed-with-zsh-bench/))用 zsh-bench 測試 zsh 的啟動速度。這邊還有另外兩個測試 zsh 啟動速度的方法，一個比較簡單用是 time 指令，另一個是用 zsh 的 profiling 工具，可以看到詳細的時間花費。
 
